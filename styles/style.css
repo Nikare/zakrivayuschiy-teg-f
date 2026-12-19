@@ -32,7 +32,7 @@
 }
 
 .content-block {
-  border: 2px solid #000;
+  border: var(--default-border);
   background-color: var(--content-block-bg-color);
 }
 
@@ -40,7 +40,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  border: 2px solid var(--border-color);
+  border: var(--default-border);
   font-family: var(--accent-font-family, sans-serif);
   font-size: var(--button-font-size, 14px);
   line-height: 1;
@@ -86,11 +86,42 @@
 
 .card__image-wrapper {
   position: relative;
+  overflow: hidden;
+  border-block-start: var(--default-border);
+  border-block-end: var(--default-border);
 }
 
 .card__image {
   display: block;
   max-inline-size: 100%;
+}
+
+.card__image--filtered-1 {
+  filter: sepia(0.4) saturate(0.5);
+}
+
+.card__image--filtered-2 {
+  filter: saturate(4);
+}
+
+.card__image--filtered-3 {
+  filter: sepia(0.1) hue-rotate(30deg) saturate(1.15) brightness(0.97);
+}
+
+.card__image--filtered-4 {
+  filter: invert(1) contrast(0.55);
+}
+
+.card__image--filtered-5 {
+  filter: sepia(0.9);
+}
+
+.card__image--filtered-6 {
+  filter: blur(20px);
+}
+
+.card__image--filtered-7 {
+  filter: invert(0.375) hue-rotate(90deg) saturate(1.8) contrast(1.5) blur(2px);
 }
 
 .card__watermark {
@@ -110,8 +141,8 @@
 }
 
 @supports (
-  (text-stroke: 1px var(--watermark-stroke-color, #fff)) or
-    (-webkit-text-stroke: 1px var(--watermark-stroke-color, #fff))
+  (text-stroke: 1px var(--watermark-stroke-color)) or
+    (-webkit-text-stroke: 1px var(--watermark-stroke-color))
 ) {
   .card__watermark {
     text-shadow: none;
