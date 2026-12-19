@@ -12,6 +12,10 @@
 
 .page {
   font-family: var(--main-font-family, sans-serif);
+  background-color: #d3d3d3;
+  background-image: var(--bg-gradient);
+  background-size: cover;
+  background-attachment: fixed;
   min-inline-size: 320px;
   min-block-size: 100dvb;
   font-variation-settings: 'wght' var(--main-font-wight-normal, 400);
