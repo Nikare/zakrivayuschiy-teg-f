@@ -10,13 +10,41 @@
 
 */
 
+/* Mixins */
+.container {
+  margin: 0 auto;
+  inline-size: var(--container-inline-size);
+}
+
+/* Page */
 .page {
+  padding: 100px 0;
+  color: var(--text-color);
   font-family: var(--main-font-family, sans-serif);
-  background-color: #d3d3d3;
+  background-color: var(--bg-color);
   background-image: var(--bg-gradient);
   background-size: cover;
   background-attachment: fixed;
-  min-inline-size: 320px;
+  min-inline-size: 375px;
   min-block-size: 100dvb;
   font-variation-settings: 'wght' var(--main-font-wight-normal, 400);
+}
+
+/* Header */
+.header {
+  border: 2px solid #000;
+  padding: clamp(7.625rem, 7.4515rem + 0.7401vw, 8.125rem) 10px;
+  text-align: center;
+  background-color: #fff;
+  line-height: 1;
+  font-family: var(--accent-font-family, sans-serif);
+}
+
+.header__logo {
+  font-size: clamp(3.0625rem, 2.7156rem + 1.4801vw, 4.0625rem);
+}
+
+.header__title {
+  margin-block-start: 20px;
+  font-size: clamp(0.875rem, 0.6799rem + 0.8326vw, 1.4375rem);
 }
