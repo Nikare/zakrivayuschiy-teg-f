@@ -21,10 +21,12 @@
   --default-border: 2px solid #000;
 
   --text-color: #000;
+  --accent-color: #000;
   --watermark-stroke-color: #fff;
   --dialog-backdrop-color: rgb(0 0 0 / 0.75);
 
   --bg-color: #d3d3d3;
   --content-block-bg-color: #fff;
   --button-bg-color: #fff;
+  --button-hover-text-color: #fff;
 }

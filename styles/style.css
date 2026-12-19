@@ -41,15 +41,50 @@
 }
 
 .button {
+  position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
   border: var(--default-border);
+  overflow: hidden;
+  color: var(--button-hover-text-color);
   font-family: var(--accent-font-family, sans-serif);
   font-size: var(--button-font-size, 14px);
   line-height: 1;
   background-color: var(--button-bg-color);
+  transition: box-shadow 0.3s ease;
   cursor: pointer;
+  isolation: isolate;
+  appearance: none;
+}
+
+.button__text {
+  position: relative;
+  mix-blend-mode: difference;
+}
+
+.button::before {
+  content: '';
+  position: absolute;
+  background-color: var(--accent-color);
+  transition: transform 0.5s ease-in-out;
+  transform: translateX(-100%);
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.button:hover::before {
+  transform: translateX(0);
+}
+
+.button:focus {
+  outline: none;
+}
+
+.button:focus-visible {
+  box-shadow: 2px 2px var(--accent-color);
 }
 
 /* Header */
@@ -198,8 +233,10 @@
 }
 
 .button-save__icon {
+  position: relative;
   inline-size: var(--button-save-icon-size);
   block-size: var(--button-save-icon-size);
+  mix-blend-mode: difference;
 }
 
 /* Dialog */
@@ -236,6 +273,6 @@
 .dialog__button {
   margin-block-start: 30px;
   padding: 10px;
-  inline-size: 100%;
   text-transform: uppercase;
+  inline-size: 100%;
 }
