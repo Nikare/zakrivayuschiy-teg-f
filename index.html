@@ -47,14 +47,14 @@
           </p>
           <p class="card__text">Извините, я очень тороплюсь 😊</p>
           <div class="card__buttons">
-            <button class="card__icon-button">
+            <button type="button" class="card__icon-button">
               <img
                 class="like-icon"
                 src="./svg/heart.svg"
                 alt="Иконка сердечка"
               />
             </button>
-            <button class="card__like-button button">
+            <button type="button" class="card__like-button button">
               <span class="button__text">Like</span>
             </button>
           </div>
@@ -83,14 +83,14 @@
             Место для ваших воспоминаний о начале первого спринта.
           </p>
           <div class="card__buttons">
-            <button class="card__icon-button">
+            <button type="button" class="card__icon-button">
               <img
                 class="like-icon"
                 src="./svg/heart.svg"
                 alt="Иконка сердечка"
               />
             </button>
-            <button class="card__like-button button">
+            <button type="button" class="card__like-button button">
               <span class="button__text">Like</span>
             </button>
           </div>
@@ -117,14 +117,14 @@
             Место для ваших воспоминаний об окончании первого спринта.
           </p>
           <div class="card__buttons">
-            <button class="card__icon-button">
+            <button type="button" class="card__icon-button">
               <img
                 class="like-icon"
                 src="./svg/heart.svg"
                 alt="Иконка сердечка"
               />
             </button>
-            <button class="card__like-button button">
+            <button type="button" class="card__like-button button">
               <span class="button__text">Like</span>
             </button>
           </div>
@@ -153,14 +153,14 @@
             Место для ваших воспоминаний о начале второго спринта.
           </p>
           <div class="card__buttons">
-            <button class="card__icon-button">
+            <button type="button" class="card__icon-button">
               <img
                 class="like-icon"
                 src="./svg/heart.svg"
                 alt="Иконка сердечка"
               />
             </button>
-            <button class="card__like-button button">
+            <button type="button" class="card__like-button button">
               <span class="button__text">Like</span>
             </button>
           </div>
@@ -190,14 +190,14 @@
             Место для ваших воспоминаний об окончании второго спринта.
           </p>
           <div class="card__buttons">
-            <button class="card__icon-button">
+            <button type="button" class="card__icon-button">
               <img
                 class="like-icon"
                 src="./svg/heart.svg"
                 alt="Иконка сердечка"
               />
             </button>
-            <button class="card__like-button button">
+            <button type="button" class="card__like-button button">
               <span class="button__text">Like</span>
             </button>
           </div>
@@ -224,14 +224,14 @@
             Место для ваших воспоминаний о начале третьего спринта.
           </p>
           <div class="card__buttons">
-            <button class="card__icon-button">
+            <button type="button" class="card__icon-button">
               <img
                 class="like-icon"
                 src="./svg/heart.svg"
                 alt="Иконка сердечка"
               />
             </button>
-            <button class="card__like-button button">
+            <button type="button" class="card__like-button button">
               <span class="button__text">Like</span>
             </button>
           </div>
@@ -260,14 +260,14 @@
             Место для ваших воспоминаний об окончании третьего спринта.
           </p>
           <div class="card__buttons">
-            <button class="card__icon-button">
+            <button type="button" class="card__icon-button">
               <img
                 class="like-icon"
                 src="./svg/heart.svg"
                 alt="Иконка сердечка"
               />
             </button>
-            <button class="card__like-button button">
+            <button type="button" class="card__like-button button">
               <span class="button__text">Like</span>
             </button>
           </div>
@@ -298,14 +298,14 @@
             этой точке пути.
           </p>
           <div class="card__buttons">
-            <button class="card__icon-button">
+            <button type="button" class="card__icon-button">
               <img
                 class="like-icon"
                 src="./svg/heart.svg"
                 alt="Иконка сердечка"
               />
             </button>
-            <button class="card__like-button button">
+            <button type="button" class="card__like-button button">
               <span class="button__text">Like</span>
             </button>
           </div>
@@ -313,12 +313,31 @@
       </article>
 
       <div class="button-save-wrapper">
-        <button class="button-save button">
+        <button
+          type="button"
+          class="button-save button"
+          onclick="window['dialog'].showModal()"
+          aria-controls="dialog-id"
+        >
           <svg class="button-save__icon">
             <use href="./svg/floppy.svg#floppy" />
           </svg>
           <span class="button-text">Сохранить на память</span>
         </button>
+
+        <dialog class="dialog content-block" id="dialog">
+          <form class="dialog__form" method="dialog">
+            <div class="dialog__content">
+              <svg class="dialog__icon">
+                <use href="./svg/floppy.svg#floppy" />
+              </svg>
+              <p class="dialog__text">Вставьте дискету, чтобы продолжить</p>
+            </div>
+            <button type="submit" class="dialog__button button">
+              <span class="button-text">Ok</span>
+            </button>
+          </form>
+        </dialog>
       </div>
     </main>
 
