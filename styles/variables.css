@@ -14,10 +14,11 @@
   --default-font-size: 1.125rem;
   --button-font-size: 0.875rem;
   --container-inline-size: clamp(23.4375rem, 16.3911rem + 30.0648vw, 43.75rem);
-  --button-save-icon-size: clamp(1.75rem, 1.9018rem + -0.6475vw, 1.3125rem);
+  --button-save-icon-size: clamp(21px, calc(30.45px - 0.65vw), 28px);
 
   --text-color: #000;
   --border-color: #000;
+  --watermark-stroke-color: #fff;
 
   --bg-color: #d3d3d3;
   --content-block-bg-color: #fff;
